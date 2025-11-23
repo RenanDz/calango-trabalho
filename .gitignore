@@ -1,0 +1,42 @@
+# === Dependências PHP (Composer) ===
+/vendor/
+
+# === Dependências front (se um dia usar) ===
+/node_modules/
+
+# === Ambiente / segredos ===
+.env
+.env.*
+
+# Se o teu db.php tiver senha local, ignora ele
+/config/db.php
+
+# (opcional forte) se tiver um db.example.php versiona ele
+# /config/db.example.php  <-- esse NÃO coloca no ignore
+
+# === Logs / cache / temporários ===
+/logs/
+/tmp/
+/cache/
+/storage/
+/public/cache/
+/public/uploads/
+
+# === Arquivos gerados ===
+*.log
+*.cache
+*.tmp
+
+# === IDEs ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# === Sistema operacional ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === XAMPP / local server ===
+*.pid
